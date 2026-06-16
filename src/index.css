@@ -1,0 +1,111 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #7196e2;
+  color: #000000;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.descripcion {
+  color: #000000;
+  margin-bottom: 24px;
+}
+
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.formulario {
+  margin-top: 20px;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 6px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border: 1px solid #5777a8;
+  border-radius: 8px;
+  font-family: inherit;
+}
+
+.buscador {
+  margin-top: 12px;
+}
+
+button {
+  background: #6a92e9;
+  color: rgb(0, 0, 0);
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.btn-eliminar {
+  background: #cc2121;
+}
+
+.btn-eliminar:hover {
+  background: #c22525;
+}
+
+.error {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.lista-posts {
+  display: grid;
+  gap: 16px;
+}
+
+.post {
+  border: 1px solid #e5e7eb;
+  padding: 16px;
+  border-radius: 10px;
+  background: #f9fafb;
+}
+
+.post h4 {
+  margin-top: 0;
+  text-transform: capitalize;
+}
+
+.post .autor {
+  font-size: 0.85rem;
+  color: #6b7280;
+  font-style: italic;
+  margin: 4px 0;
+}
+
+hr {
+  margin: 28px 0;
+  border: none;
+  border-top: 1px solid #e5e7eb;
+}
